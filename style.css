@@ -1,0 +1,302 @@
+*{
+   
+    list-style: none;
+    box-sizing: border-box;
+}  
+body{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    font-weight: 600;
+    background: #000;
+
+    
+}
+
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: 600;
+
+
+}
+p{
+    font-weight: 400;
+    font-size: 14px;
+
+}
+
+.header{
+    position:relative;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+h2{
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-transform: capitalize;
+    color:#ffffff;
+    margin-left: 50px;
+}
+.navbar{
+    margin-right: 50px;
+}
+.navbar a{
+    font-size:14px ;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform:capitalize;
+    color: #ffffff;
+    margin-left: 35px;
+    transition: 0.3s;
+
+}
+.navbar a:hover{
+     border:1px solid #ffffff;
+    padding: 2px 5px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 4px white ;
+
+}
+.navbar a.active{
+    color:aqua;
+}
+.home{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10%;
+    margin-top: -50px;
+    z-index: 1;
+
+}
+.home-contant{
+    max-width: 600px;
+}
+
+.home-contant h1{
+font-size: 40px;
+font-weight: 700;
+text-transform: capitalize;
+color:#ffffff;
+display: inline-block;
+animation: rabbi 5s forwards;
+
+}
+
+.home-contant .first-span{
+font-size: 14px;
+font-weight: 700;
+text-transform: capitalize;
+color:#ffffff ;
+margin-left: -20px;
+position: relative;
+top:-6px;
+color: aqua;
+}
+.first{
+    margin-top: -20px;
+}
+
+.home-contant h3{
+    margin-top: -18px;
+    color: #ffffff;
+font-size:32px;
+font-weight: 700;
+text-transform: capitalize;
+font-family: sans-serif;
+}
+.home-contant .sec-span {
+    position: relative;
+    display: inline-block;
+    color: #ff8800;
+    vertical-align: bottom;
+    overflow: hidden;
+    height: 32px;
+    
+}
+.home-contant .sec-span .span{
+  position: relative;
+  top: -5px;
+    display: block;
+    animation: shihab 5s infinite ease;
+}
+@keyframes shihab{
+    0% {transform: translatey(0%);}
+    25% {transform: translatey(-100%);}
+    50% {transform: translatey(-200%);}
+    75% {transform: translatey(-300%);}
+    100% {transform: translatey(-400%);}
+}
+.home-contant p{
+    font-size: 14px;color: rgb(0, 255, 255);
+    font-weight: 700;
+    margin: 20px 0 40px;
+    cursor: pointer;
+    position: relative;    
+}
+.home-contant p:hover{
+    color:#ffffff
+}
+.home-contant .btn-box{
+    display: flex;
+    justify-content: space-between;
+    width: 345px;
+    height: 50px;
+
+
+}
+.home-contant .btn-box a{
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+  width: 150px;
+  height: 100%;
+  background: aqua;
+  border :2px solid aqua;
+  border-radius: 8px;
+  font-size: 19px;
+  color: aqua;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: capitalize;
+  z-index: 1;
+  overflow: hidden;
+}
+.btn-box a:nth-child(2){
+  background: transparent;
+  color:aqua ;
+}
+
+.btn-box a::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    z-index: -1;
+    transition: 1s;
+}
+.btn-box a:hover::before{
+    width: 100%;
+    background: aqua;
+}
+.btn-box a:hover{
+   color:#000;
+}
+.btn-box a:nth-child(1){
+    background: transparent;
+}
+.home-sec{
+    position: absolute;
+    bottom:40px;
+   width: 170px;
+    display: flex;
+    justify-content: space-between;
+}
+.home-sec a{
+    position: relative;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid aqua;
+    border-radius: 50%;
+    font-size: 20px;
+    color:aqua;
+    text-decoration: none;
+    transition: 0.5s;
+}
+.home-sec a:hover{
+    background:aqua;
+    color: rgb(0, 0, 0);
+}
+.img .rabbi-img{
+   height: 200px;
+   width: 200px;
+    position: relative;
+   justify-content: center;
+   align-items: center;
+   margin-left: 150px;
+   z-index: -1;
+   border: 2px solid aqua;
+   border-radius: 50%;
+   box-shadow:  2px 2px 4px aqua,-2px -2px 4px aqua;
+   cursor:pointer;
+   transition: all 1s ease;
+}
+.home .img .rabbi-img hover{
+    position: absolute;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    box-shadow:inset 2px 2px 4px rgb(0, 0, 0) inset -2px -2px 4px rgb(0, 0, 0);
+    transform:scale(1.05) ;
+}
+@media screen and (max-width:600px) {
+    body{
+        background-size: auto;
+        background-repeat: no-repeat;
+        overflow: hidden;
+        height:900px;
+        margin: 0;
+        object-fit: cover;
+    }
+    h2{
+    font-size: 18px;
+   
+    margin-left: 25px;}
+    .navbar{
+    margin-right: 25px;
+}
+    .home{
+        flex-direction: column;
+    }
+    .img .rabbi-img{
+        margin-top: 90px;
+        height: 150px;
+        width: 150px;
+    }
+    .home-contant{
+    max-width:400px;
+    position: relative;
+    top: -28%;
+    left: 0;
+}
+.home-contant h1{
+font-size: 28px;
+}
+
+.home-contant h3{
+font-size:22px;
+margin-top: 10px;
+
+}
+.home-contant .sec-span {
+    height: 20px;
+}
+.home-contant p{
+    font-size: 18px;
+    margin:10px 0 20px ;
+     
+}
+
+
+.home-contant .btn-box{
+    width:345px;
+    height: 50px;
+    margin-top: 50px;
+}
+.home-sec{
+
+   bottom: -100px;
+}
+}
